@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/master.swiftdeps"
+  },
+  "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.derived/runner.swift": {
+    "dependencies": "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/runner.d",
+    "object": "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/runner.swift.o",
+    "swiftmodule": "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/runner~partial.swiftmodule",
+    "swift-dependencies": "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/runner.swiftdeps",
+    "diagnostics": "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/runner.dia"
+  }
+}

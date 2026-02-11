@@ -1,0 +1,733 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.xctest/Contents/MacOS/MedCalcPackageTests",
+      "packagePath" : "/Users/geffreyklein/Documents/MedCalc",
+      "productName" : "MedCalcPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.MedCalc-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/sources",
+      "importPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/MedCalcApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/Models/BMICalculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/Models/Calculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/Repositories/CalculatorRepository.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/Views/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "MedCalc",
+      "moduleOutputPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalc.swiftmodule",
+      "objects" : [
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/MedCalcApp.swift.o",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/BMICalculator.swift.o",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/Calculator.swift.o",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/CalculatorRepository.swift.o",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/ContentView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/include/MedCalc-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "medcalc"
+      ],
+      "outputFileMapPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/MedCalcApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/BMICalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/Calculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/CalculatorRepository.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalc.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/geffreyklein/Documents/MedCalc/MedCalc/MedCalcApp.swift",
+        "/Users/geffreyklein/Documents/MedCalc/MedCalc/Models/BMICalculator.swift",
+        "/Users/geffreyklein/Documents/MedCalc/MedCalc/Models/Calculator.swift",
+        "/Users/geffreyklein/Documents/MedCalc/MedCalc/Repositories/CalculatorRepository.swift",
+        "/Users/geffreyklein/Documents/MedCalc/MedCalc/Views/ContentView.swift"
+      ],
+      "tempsPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.MedCalcPackageTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/sources",
+      "importPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalcTests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "MedCalcPackageTests",
+      "moduleOutputPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalcPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx10.13",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/include/MedCalcPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "medcalc"
+      ],
+      "outputFileMapPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalcPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.MedCalcTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/sources",
+      "importPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/Tests/BMICalculatorTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/Tests/ProjectTests/ProjectStructureTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalc.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "MedCalcTests",
+      "moduleOutputPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalcTests.swiftmodule",
+      "objects" : [
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/BMICalculatorTests.swift.o",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/ProjectStructureTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "medcalc"
+      ],
+      "outputFileMapPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/BMICalculatorTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/ProjectStructureTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalcTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/geffreyklein/Documents/MedCalc/Tests/BMICalculatorTests.swift",
+        "/Users/geffreyklein/Documents/MedCalc/Tests/ProjectTests/ProjectStructureTests.swift"
+      ],
+      "tempsPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "MedCalc" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MedCalc",
+      "-package-name",
+      "medcalc",
+      "-c",
+      "/Users/geffreyklein/Documents/MedCalc/MedCalc/MedCalcApp.swift",
+      "/Users/geffreyklein/Documents/MedCalc/MedCalc/Models/BMICalculator.swift",
+      "/Users/geffreyklein/Documents/MedCalc/MedCalc/Models/Calculator.swift",
+      "/Users/geffreyklein/Documents/MedCalc/MedCalc/Repositories/CalculatorRepository.swift",
+      "/Users/geffreyklein/Documents/MedCalc/MedCalc/Views/ContentView.swift",
+      "-I",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/include/MedCalc-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "medcalc",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "MedCalcPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MedCalcPackageTests",
+      "-package-name",
+      "medcalc",
+      "-c",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx10.13",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/include/MedCalcPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "medcalc",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "MedCalcTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "MedCalcTests",
+      "-package-name",
+      "medcalc",
+      "-c",
+      "/Users/geffreyklein/Documents/MedCalc/Tests/BMICalculatorTests.swift",
+      "/Users/geffreyklein/Documents/MedCalc/Tests/ProjectTests/ProjectStructureTests.swift",
+      "-I",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "medcalc",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "MedCalc" : [
+
+    ],
+    "MedCalcPackageTests" : [
+      "MedCalcTests",
+      "MedCalc"
+    ],
+    "MedCalcTests" : [
+      "MedCalc"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/MedCalcApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/Models/BMICalculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/Models/Calculator.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/Repositories/CalculatorRepository.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/MedCalc/Views/ContentView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/sources"
+    },
+    "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/sources"
+    },
+    "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/BMICalculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/Calculator.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/CalculatorRepository.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/MedCalcApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/BMICalculatorTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/ProjectStructureTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/Tests/BMICalculatorTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/Tests/ProjectTests/ProjectStructureTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/sources"
+    },
+    "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}

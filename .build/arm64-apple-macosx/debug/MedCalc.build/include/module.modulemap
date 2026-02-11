@@ -1,0 +1,3 @@
+module MedCalc {
+    header "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalc.build/include/MedCalc-Swift.h"
+}
