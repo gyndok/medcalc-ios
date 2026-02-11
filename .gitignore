@@ -2,3 +2,6 @@
 .swiftpm/
 *.xcworkspace/
 xcuserdata/
+.build/
+.swiftpm/
+*.xcuserstate
