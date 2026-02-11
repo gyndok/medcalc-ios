@@ -5,15 +5,15 @@ import SwiftData
 class Calculator {
     var id: UUID
     var name: String
-    var description: String
+    var calculatorDescription: String
     var category: String
     var isFavorite: Bool
     var lastUsed: Date
     
-    init(id: UUID = UUID(), name: String, description: String, category: String, isFavorite: Bool = false, lastUsed: Date = Date()) {
+    init(id: UUID = UUID(), name: String, calculatorDescription: String, category: String, isFavorite: Bool = false, lastUsed: Date = Date()) {
         self.id = id
         self.name = name
-        self.description = description
+        self.calculatorDescription = calculatorDescription
         self.category = category
         self.isFavorite = isFavorite
         self.lastUsed = lastUsed

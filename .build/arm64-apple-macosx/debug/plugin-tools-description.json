@@ -274,6 +274,10 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/Tests/SwiftDataConfigurationTests.swift"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
         },
         {
@@ -290,7 +294,8 @@
       "moduleOutputPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalcTests.swiftmodule",
       "objects" : [
         "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/BMICalculatorTests.swift.o",
-        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/ProjectStructureTests.swift.o"
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/ProjectStructureTests.swift.o",
+        "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/SwiftDataConfigurationTests.swift.o"
       ],
       "otherArguments" : [
         "-target",
@@ -358,13 +363,18 @@
         },
         {
           "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/SwiftDataConfigurationTests.swift.o"
+        },
+        {
+          "kind" : "file",
           "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules/MedCalcTests.swiftmodule"
         }
       ],
       "prepareForIndexing" : false,
       "sources" : [
         "/Users/geffreyklein/Documents/MedCalc/Tests/BMICalculatorTests.swift",
-        "/Users/geffreyklein/Documents/MedCalc/Tests/ProjectTests/ProjectStructureTests.swift"
+        "/Users/geffreyklein/Documents/MedCalc/Tests/ProjectTests/ProjectStructureTests.swift",
+        "/Users/geffreyklein/Documents/MedCalc/Tests/SwiftDataConfigurationTests.swift"
       ],
       "tempsPath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build",
       "wholeModuleOptimization" : false
@@ -519,6 +529,7 @@
       "-c",
       "/Users/geffreyklein/Documents/MedCalc/Tests/BMICalculatorTests.swift",
       "/Users/geffreyklein/Documents/MedCalc/Tests/ProjectTests/ProjectStructureTests.swift",
+      "/Users/geffreyklein/Documents/MedCalc/Tests/SwiftDataConfigurationTests.swift",
       "-I",
       "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/Modules",
       "-target",
@@ -693,6 +704,10 @@
         {
           "kind" : "file",
           "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/ProjectStructureTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/SwiftDataConfigurationTests.swift.o"
         }
       ],
       "outputFilePath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcPackageTests.product/Objects.LinkFileList"
@@ -711,6 +726,10 @@
         {
           "kind" : "file",
           "name" : "/Users/geffreyklein/Documents/MedCalc/Tests/ProjectTests/ProjectStructureTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/geffreyklein/Documents/MedCalc/Tests/SwiftDataConfigurationTests.swift"
         }
       ],
       "outputFilePath" : "/Users/geffreyklein/Documents/MedCalc/.build/arm64-apple-macosx/debug/MedCalcTests.build/sources"
